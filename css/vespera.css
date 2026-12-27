@@ -1,0 +1,151 @@
+/* Vespera — Complete @font-face Stylesheet (12 Styles) */
+/* Repository: https://github.com/Krish-CS/Vespera */
+/* Encoding: Unicode (UTF-8) · 199 mapped codepoints · UPM 1000 */
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-Light.woff2') format('woff2'),
+    url('../OTF/Vespera-Light.otf') format('opentype'),
+    url('../TTF/Vespera-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-LightItalic.woff2') format('woff2'),
+    url('../OTF/Vespera-LightItalic.otf') format('opentype'),
+    url('../TTF/Vespera-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-Regular.woff2') format('woff2'),
+    url('../OTF/Vespera-Regular.otf') format('opentype'),
+    url('../TTF/Vespera-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-Italic.woff2') format('woff2'),
+    url('../OTF/Vespera-Italic.otf') format('opentype'),
+    url('../TTF/Vespera-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-Medium.woff2') format('woff2'),
+    url('../OTF/Vespera-Medium.otf') format('opentype'),
+    url('../TTF/Vespera-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-MediumItalic.woff2') format('woff2'),
+    url('../OTF/Vespera-MediumItalic.otf') format('opentype'),
+    url('../TTF/Vespera-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-SemiBold.woff2') format('woff2'),
+    url('../OTF/Vespera-SemiBold.otf') format('opentype'),
+    url('../TTF/Vespera-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-SemiBoldItalic.woff2') format('woff2'),
+    url('../OTF/Vespera-SemiBoldItalic.otf') format('opentype'),
+    url('../TTF/Vespera-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-Bold.woff2') format('woff2'),
+    url('../OTF/Vespera-Bold.otf') format('opentype'),
+    url('../TTF/Vespera-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-BoldItalic.woff2') format('woff2'),
+    url('../OTF/Vespera-BoldItalic.otf') format('opentype'),
+    url('../TTF/Vespera-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-Heavy.woff2') format('woff2'),
+    url('../OTF/Vespera-Heavy.otf') format('opentype'),
+    url('../TTF/Vespera-Heavy.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Vespera';
+  src:
+    url('../WOFF2/Vespera-HeavyItalic.woff2') format('woff2'),
+    url('../OTF/Vespera-HeavyItalic.otf') format('opentype'),
+    url('../TTF/Vespera-HeavyItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+:root {
+  --font-vespera: 'Vespera', sans-serif;
+}

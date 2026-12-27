@@ -1,0 +1,1011 @@
+{
+  "unitsPerEm": 1000,
+  "ascender": 768,
+  "descender": -208,
+  "glyphCount": 200,
+  "mappedCodepoints": 199,
+  "uppercase": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "lowercase": "abcdefghijklmnopqrstuvwxyz",
+  "digits": "0123456789",
+  "punctuation": "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~·–—‘’“”•…",
+  "currency": "$€",
+  "latinExtended": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿŒœŞşŠšŸŽž",
+  "unicodeRange": "U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212",
+  "codepoints": [
+    {
+      "codepoint": "U+0020",
+      "char": " ",
+      "glyph": "space"
+    },
+    {
+      "codepoint": "U+0021",
+      "char": "!",
+      "glyph": "uni0021"
+    },
+    {
+      "codepoint": "U+0022",
+      "char": "\"",
+      "glyph": "uni0022"
+    },
+    {
+      "codepoint": "U+0023",
+      "char": "#",
+      "glyph": "uni0023"
+    },
+    {
+      "codepoint": "U+0024",
+      "char": "$",
+      "glyph": "uni0024"
+    },
+    {
+      "codepoint": "U+0025",
+      "char": "%",
+      "glyph": "uni0025"
+    },
+    {
+      "codepoint": "U+0026",
+      "char": "&",
+      "glyph": "uni0026"
+    },
+    {
+      "codepoint": "U+0027",
+      "char": "'",
+      "glyph": "uni0027"
+    },
+    {
+      "codepoint": "U+0028",
+      "char": "(",
+      "glyph": "uni0028"
+    },
+    {
+      "codepoint": "U+0029",
+      "char": ")",
+      "glyph": "uni0029"
+    },
+    {
+      "codepoint": "U+002A",
+      "char": "*",
+      "glyph": "uni002A"
+    },
+    {
+      "codepoint": "U+002B",
+      "char": "+",
+      "glyph": "uni002B"
+    },
+    {
+      "codepoint": "U+002C",
+      "char": ",",
+      "glyph": "uni002C"
+    },
+    {
+      "codepoint": "U+002D",
+      "char": "-",
+      "glyph": "uni002D"
+    },
+    {
+      "codepoint": "U+002E",
+      "char": ".",
+      "glyph": "uni002E"
+    },
+    {
+      "codepoint": "U+002F",
+      "char": "/",
+      "glyph": "uni002F"
+    },
+    {
+      "codepoint": "U+0030",
+      "char": "0",
+      "glyph": "0"
+    },
+    {
+      "codepoint": "U+0031",
+      "char": "1",
+      "glyph": "1"
+    },
+    {
+      "codepoint": "U+0032",
+      "char": "2",
+      "glyph": "2"
+    },
+    {
+      "codepoint": "U+0033",
+      "char": "3",
+      "glyph": "3"
+    },
+    {
+      "codepoint": "U+0034",
+      "char": "4",
+      "glyph": "4"
+    },
+    {
+      "codepoint": "U+0035",
+      "char": "5",
+      "glyph": "5"
+    },
+    {
+      "codepoint": "U+0036",
+      "char": "6",
+      "glyph": "6"
+    },
+    {
+      "codepoint": "U+0037",
+      "char": "7",
+      "glyph": "7"
+    },
+    {
+      "codepoint": "U+0038",
+      "char": "8",
+      "glyph": "8"
+    },
+    {
+      "codepoint": "U+0039",
+      "char": "9",
+      "glyph": "9"
+    },
+    {
+      "codepoint": "U+003A",
+      "char": ":",
+      "glyph": "uni003A"
+    },
+    {
+      "codepoint": "U+003B",
+      "char": ";",
+      "glyph": "uni003B"
+    },
+    {
+      "codepoint": "U+003C",
+      "char": "<",
+      "glyph": "uni003C"
+    },
+    {
+      "codepoint": "U+003D",
+      "char": "=",
+      "glyph": "uni003D"
+    },
+    {
+      "codepoint": "U+003E",
+      "char": ">",
+      "glyph": "uni003E"
+    },
+    {
+      "codepoint": "U+003F",
+      "char": "?",
+      "glyph": "uni003F"
+    },
+    {
+      "codepoint": "U+0040",
+      "char": "@",
+      "glyph": "uni0040"
+    },
+    {
+      "codepoint": "U+0041",
+      "char": "A",
+      "glyph": "A"
+    },
+    {
+      "codepoint": "U+0042",
+      "char": "B",
+      "glyph": "B"
+    },
+    {
+      "codepoint": "U+0043",
+      "char": "C",
+      "glyph": "C"
+    },
+    {
+      "codepoint": "U+0044",
+      "char": "D",
+      "glyph": "D"
+    },
+    {
+      "codepoint": "U+0045",
+      "char": "E",
+      "glyph": "E"
+    },
+    {
+      "codepoint": "U+0046",
+      "char": "F",
+      "glyph": "F"
+    },
+    {
+      "codepoint": "U+0047",
+      "char": "G",
+      "glyph": "G"
+    },
+    {
+      "codepoint": "U+0048",
+      "char": "H",
+      "glyph": "H"
+    },
+    {
+      "codepoint": "U+0049",
+      "char": "I",
+      "glyph": "I"
+    },
+    {
+      "codepoint": "U+004A",
+      "char": "J",
+      "glyph": "J"
+    },
+    {
+      "codepoint": "U+004B",
+      "char": "K",
+      "glyph": "K"
+    },
+    {
+      "codepoint": "U+004C",
+      "char": "L",
+      "glyph": "L"
+    },
+    {
+      "codepoint": "U+004D",
+      "char": "M",
+      "glyph": "M"
+    },
+    {
+      "codepoint": "U+004E",
+      "char": "N",
+      "glyph": "N"
+    },
+    {
+      "codepoint": "U+004F",
+      "char": "O",
+      "glyph": "O"
+    },
+    {
+      "codepoint": "U+0050",
+      "char": "P",
+      "glyph": "P"
+    },
+    {
+      "codepoint": "U+0051",
+      "char": "Q",
+      "glyph": "Q"
+    },
+    {
+      "codepoint": "U+0052",
+      "char": "R",
+      "glyph": "R"
+    },
+    {
+      "codepoint": "U+0053",
+      "char": "S",
+      "glyph": "S"
+    },
+    {
+      "codepoint": "U+0054",
+      "char": "T",
+      "glyph": "T"
+    },
+    {
+      "codepoint": "U+0055",
+      "char": "U",
+      "glyph": "U"
+    },
+    {
+      "codepoint": "U+0056",
+      "char": "V",
+      "glyph": "V"
+    },
+    {
+      "codepoint": "U+0057",
+      "char": "W",
+      "glyph": "W"
+    },
+    {
+      "codepoint": "U+0058",
+      "char": "X",
+      "glyph": "X"
+    },
+    {
+      "codepoint": "U+0059",
+      "char": "Y",
+      "glyph": "Y"
+    },
+    {
+      "codepoint": "U+005A",
+      "char": "Z",
+      "glyph": "Z"
+    },
+    {
+      "codepoint": "U+005B",
+      "char": "[",
+      "glyph": "uni005B"
+    },
+    {
+      "codepoint": "U+005C",
+      "char": "\\",
+      "glyph": "uni005C"
+    },
+    {
+      "codepoint": "U+005D",
+      "char": "]",
+      "glyph": "uni005D"
+    },
+    {
+      "codepoint": "U+005E",
+      "char": "^",
+      "glyph": "uni005E"
+    },
+    {
+      "codepoint": "U+005F",
+      "char": "_",
+      "glyph": "uni005F"
+    },
+    {
+      "codepoint": "U+0060",
+      "char": "`",
+      "glyph": "uni0060"
+    },
+    {
+      "codepoint": "U+0061",
+      "char": "a",
+      "glyph": "a"
+    },
+    {
+      "codepoint": "U+0062",
+      "char": "b",
+      "glyph": "b"
+    },
+    {
+      "codepoint": "U+0063",
+      "char": "c",
+      "glyph": "c"
+    },
+    {
+      "codepoint": "U+0064",
+      "char": "d",
+      "glyph": "d"
+    },
+    {
+      "codepoint": "U+0065",
+      "char": "e",
+      "glyph": "e"
+    },
+    {
+      "codepoint": "U+0066",
+      "char": "f",
+      "glyph": "f"
+    },
+    {
+      "codepoint": "U+0067",
+      "char": "g",
+      "glyph": "g"
+    },
+    {
+      "codepoint": "U+0068",
+      "char": "h",
+      "glyph": "h"
+    },
+    {
+      "codepoint": "U+0069",
+      "char": "i",
+      "glyph": "i"
+    },
+    {
+      "codepoint": "U+006A",
+      "char": "j",
+      "glyph": "j"
+    },
+    {
+      "codepoint": "U+006B",
+      "char": "k",
+      "glyph": "k"
+    },
+    {
+      "codepoint": "U+006C",
+      "char": "l",
+      "glyph": "l"
+    },
+    {
+      "codepoint": "U+006D",
+      "char": "m",
+      "glyph": "m"
+    },
+    {
+      "codepoint": "U+006E",
+      "char": "n",
+      "glyph": "n"
+    },
+    {
+      "codepoint": "U+006F",
+      "char": "o",
+      "glyph": "o"
+    },
+    {
+      "codepoint": "U+0070",
+      "char": "p",
+      "glyph": "p"
+    },
+    {
+      "codepoint": "U+0071",
+      "char": "q",
+      "glyph": "q"
+    },
+    {
+      "codepoint": "U+0072",
+      "char": "r",
+      "glyph": "r"
+    },
+    {
+      "codepoint": "U+0073",
+      "char": "s",
+      "glyph": "s"
+    },
+    {
+      "codepoint": "U+0074",
+      "char": "t",
+      "glyph": "t"
+    },
+    {
+      "codepoint": "U+0075",
+      "char": "u",
+      "glyph": "u"
+    },
+    {
+      "codepoint": "U+0076",
+      "char": "v",
+      "glyph": "v"
+    },
+    {
+      "codepoint": "U+0077",
+      "char": "w",
+      "glyph": "w"
+    },
+    {
+      "codepoint": "U+0078",
+      "char": "x",
+      "glyph": "x"
+    },
+    {
+      "codepoint": "U+0079",
+      "char": "y",
+      "glyph": "y"
+    },
+    {
+      "codepoint": "U+007A",
+      "char": "z",
+      "glyph": "z"
+    },
+    {
+      "codepoint": "U+007B",
+      "char": "{",
+      "glyph": "uni007B"
+    },
+    {
+      "codepoint": "U+007C",
+      "char": "|",
+      "glyph": "uni007C"
+    },
+    {
+      "codepoint": "U+007D",
+      "char": "}",
+      "glyph": "uni007D"
+    },
+    {
+      "codepoint": "U+007E",
+      "char": "~",
+      "glyph": "uni007E"
+    },
+    {
+      "codepoint": "U+00A0",
+      "char": " ",
+      "glyph": "uni00A0"
+    },
+    {
+      "codepoint": "U+00A1",
+      "char": "¡",
+      "glyph": "uni00A1"
+    },
+    {
+      "codepoint": "U+00A9",
+      "char": "©",
+      "glyph": "uni00A9"
+    },
+    {
+      "codepoint": "U+00AB",
+      "char": "«",
+      "glyph": "uni00AB"
+    },
+    {
+      "codepoint": "U+00AE",
+      "char": "®",
+      "glyph": "uni00AE"
+    },
+    {
+      "codepoint": "U+00B0",
+      "char": "°",
+      "glyph": "uni00B0"
+    },
+    {
+      "codepoint": "U+00B1",
+      "char": "±",
+      "glyph": "uni00B1"
+    },
+    {
+      "codepoint": "U+00B7",
+      "char": "·",
+      "glyph": "uni00B7"
+    },
+    {
+      "codepoint": "U+00BB",
+      "char": "»",
+      "glyph": "uni00BB"
+    },
+    {
+      "codepoint": "U+00BF",
+      "char": "¿",
+      "glyph": "uni00BF"
+    },
+    {
+      "codepoint": "U+00C0",
+      "char": "À",
+      "glyph": "uni00C0"
+    },
+    {
+      "codepoint": "U+00C1",
+      "char": "Á",
+      "glyph": "uni00C1"
+    },
+    {
+      "codepoint": "U+00C2",
+      "char": "Â",
+      "glyph": "uni00C2"
+    },
+    {
+      "codepoint": "U+00C3",
+      "char": "Ã",
+      "glyph": "uni00C3"
+    },
+    {
+      "codepoint": "U+00C4",
+      "char": "Ä",
+      "glyph": "uni00C4"
+    },
+    {
+      "codepoint": "U+00C5",
+      "char": "Å",
+      "glyph": "uni00C5"
+    },
+    {
+      "codepoint": "U+00C6",
+      "char": "Æ",
+      "glyph": "uni00C6"
+    },
+    {
+      "codepoint": "U+00C7",
+      "char": "Ç",
+      "glyph": "uni00C7"
+    },
+    {
+      "codepoint": "U+00C8",
+      "char": "È",
+      "glyph": "uni00C8"
+    },
+    {
+      "codepoint": "U+00C9",
+      "char": "É",
+      "glyph": "uni00C9"
+    },
+    {
+      "codepoint": "U+00CA",
+      "char": "Ê",
+      "glyph": "uni00CA"
+    },
+    {
+      "codepoint": "U+00CB",
+      "char": "Ë",
+      "glyph": "uni00CB"
+    },
+    {
+      "codepoint": "U+00CC",
+      "char": "Ì",
+      "glyph": "uni00CC"
+    },
+    {
+      "codepoint": "U+00CD",
+      "char": "Í",
+      "glyph": "uni00CD"
+    },
+    {
+      "codepoint": "U+00CE",
+      "char": "Î",
+      "glyph": "uni00CE"
+    },
+    {
+      "codepoint": "U+00CF",
+      "char": "Ï",
+      "glyph": "uni00CF"
+    },
+    {
+      "codepoint": "U+00D0",
+      "char": "Ð",
+      "glyph": "uni00D0"
+    },
+    {
+      "codepoint": "U+00D1",
+      "char": "Ñ",
+      "glyph": "uni00D1"
+    },
+    {
+      "codepoint": "U+00D2",
+      "char": "Ò",
+      "glyph": "uni00D2"
+    },
+    {
+      "codepoint": "U+00D3",
+      "char": "Ó",
+      "glyph": "uni00D3"
+    },
+    {
+      "codepoint": "U+00D4",
+      "char": "Ô",
+      "glyph": "uni00D4"
+    },
+    {
+      "codepoint": "U+00D5",
+      "char": "Õ",
+      "glyph": "uni00D5"
+    },
+    {
+      "codepoint": "U+00D6",
+      "char": "Ö",
+      "glyph": "uni00D6"
+    },
+    {
+      "codepoint": "U+00D7",
+      "char": "×",
+      "glyph": "uni00D7"
+    },
+    {
+      "codepoint": "U+00D8",
+      "char": "Ø",
+      "glyph": "uni00D8"
+    },
+    {
+      "codepoint": "U+00D9",
+      "char": "Ù",
+      "glyph": "uni00D9"
+    },
+    {
+      "codepoint": "U+00DA",
+      "char": "Ú",
+      "glyph": "uni00DA"
+    },
+    {
+      "codepoint": "U+00DB",
+      "char": "Û",
+      "glyph": "uni00DB"
+    },
+    {
+      "codepoint": "U+00DC",
+      "char": "Ü",
+      "glyph": "uni00DC"
+    },
+    {
+      "codepoint": "U+00DD",
+      "char": "Ý",
+      "glyph": "uni00DD"
+    },
+    {
+      "codepoint": "U+00DE",
+      "char": "Þ",
+      "glyph": "uni00DE"
+    },
+    {
+      "codepoint": "U+00DF",
+      "char": "ß",
+      "glyph": "uni00DF"
+    },
+    {
+      "codepoint": "U+00E0",
+      "char": "à",
+      "glyph": "uni00E0"
+    },
+    {
+      "codepoint": "U+00E1",
+      "char": "á",
+      "glyph": "uni00E1"
+    },
+    {
+      "codepoint": "U+00E2",
+      "char": "â",
+      "glyph": "uni00E2"
+    },
+    {
+      "codepoint": "U+00E3",
+      "char": "ã",
+      "glyph": "uni00E3"
+    },
+    {
+      "codepoint": "U+00E4",
+      "char": "ä",
+      "glyph": "uni00E4"
+    },
+    {
+      "codepoint": "U+00E5",
+      "char": "å",
+      "glyph": "uni00E5"
+    },
+    {
+      "codepoint": "U+00E6",
+      "char": "æ",
+      "glyph": "uni00E6"
+    },
+    {
+      "codepoint": "U+00E7",
+      "char": "ç",
+      "glyph": "uni00E7"
+    },
+    {
+      "codepoint": "U+00E8",
+      "char": "è",
+      "glyph": "uni00E8"
+    },
+    {
+      "codepoint": "U+00E9",
+      "char": "é",
+      "glyph": "uni00E9"
+    },
+    {
+      "codepoint": "U+00EA",
+      "char": "ê",
+      "glyph": "uni00EA"
+    },
+    {
+      "codepoint": "U+00EB",
+      "char": "ë",
+      "glyph": "uni00EB"
+    },
+    {
+      "codepoint": "U+00EC",
+      "char": "ì",
+      "glyph": "uni00EC"
+    },
+    {
+      "codepoint": "U+00ED",
+      "char": "í",
+      "glyph": "uni00ED"
+    },
+    {
+      "codepoint": "U+00EE",
+      "char": "î",
+      "glyph": "uni00EE"
+    },
+    {
+      "codepoint": "U+00EF",
+      "char": "ï",
+      "glyph": "uni00EF"
+    },
+    {
+      "codepoint": "U+00F0",
+      "char": "ð",
+      "glyph": "uni00F0"
+    },
+    {
+      "codepoint": "U+00F1",
+      "char": "ñ",
+      "glyph": "uni00F1"
+    },
+    {
+      "codepoint": "U+00F2",
+      "char": "ò",
+      "glyph": "uni00F2"
+    },
+    {
+      "codepoint": "U+00F3",
+      "char": "ó",
+      "glyph": "uni00F3"
+    },
+    {
+      "codepoint": "U+00F4",
+      "char": "ô",
+      "glyph": "uni00F4"
+    },
+    {
+      "codepoint": "U+00F5",
+      "char": "õ",
+      "glyph": "uni00F5"
+    },
+    {
+      "codepoint": "U+00F6",
+      "char": "ö",
+      "glyph": "uni00F6"
+    },
+    {
+      "codepoint": "U+00F7",
+      "char": "÷",
+      "glyph": "uni00F7"
+    },
+    {
+      "codepoint": "U+00F8",
+      "char": "ø",
+      "glyph": "uni00F8"
+    },
+    {
+      "codepoint": "U+00F9",
+      "char": "ù",
+      "glyph": "uni00F9"
+    },
+    {
+      "codepoint": "U+00FA",
+      "char": "ú",
+      "glyph": "uni00FA"
+    },
+    {
+      "codepoint": "U+00FB",
+      "char": "û",
+      "glyph": "uni00FB"
+    },
+    {
+      "codepoint": "U+00FC",
+      "char": "ü",
+      "glyph": "uni00FC"
+    },
+    {
+      "codepoint": "U+00FD",
+      "char": "ý",
+      "glyph": "uni00FD"
+    },
+    {
+      "codepoint": "U+00FE",
+      "char": "þ",
+      "glyph": "uni00FE"
+    },
+    {
+      "codepoint": "U+00FF",
+      "char": "ÿ",
+      "glyph": "uni00FF"
+    },
+    {
+      "codepoint": "U+0152",
+      "char": "Œ",
+      "glyph": "uni0152"
+    },
+    {
+      "codepoint": "U+0153",
+      "char": "œ",
+      "glyph": "uni0153"
+    },
+    {
+      "codepoint": "U+015E",
+      "char": "Ş",
+      "glyph": "uni015E"
+    },
+    {
+      "codepoint": "U+015F",
+      "char": "ş",
+      "glyph": "uni015F"
+    },
+    {
+      "codepoint": "U+0160",
+      "char": "Š",
+      "glyph": "uni0160"
+    },
+    {
+      "codepoint": "U+0161",
+      "char": "š",
+      "glyph": "uni0161"
+    },
+    {
+      "codepoint": "U+0178",
+      "char": "Ÿ",
+      "glyph": "uni0178"
+    },
+    {
+      "codepoint": "U+017D",
+      "char": "Ž",
+      "glyph": "uni017D"
+    },
+    {
+      "codepoint": "U+017E",
+      "char": "ž",
+      "glyph": "uni017E"
+    },
+    {
+      "codepoint": "U+0192",
+      "char": "ƒ",
+      "glyph": "uni0192"
+    },
+    {
+      "codepoint": "U+02C6",
+      "char": "ˆ",
+      "glyph": "uni02C6"
+    },
+    {
+      "codepoint": "U+02DC",
+      "char": "˜",
+      "glyph": "uni02DC"
+    },
+    {
+      "codepoint": "U+2013",
+      "char": "–",
+      "glyph": "uni2013"
+    },
+    {
+      "codepoint": "U+2014",
+      "char": "—",
+      "glyph": "uni2014"
+    },
+    {
+      "codepoint": "U+2018",
+      "char": "‘",
+      "glyph": "uni2018"
+    },
+    {
+      "codepoint": "U+2019",
+      "char": "’",
+      "glyph": "uni2019"
+    },
+    {
+      "codepoint": "U+201A",
+      "char": "‚",
+      "glyph": "uni201A"
+    },
+    {
+      "codepoint": "U+201C",
+      "char": "“",
+      "glyph": "uni201C"
+    },
+    {
+      "codepoint": "U+201D",
+      "char": "”",
+      "glyph": "uni201D"
+    },
+    {
+      "codepoint": "U+201E",
+      "char": "„",
+      "glyph": "uni201E"
+    },
+    {
+      "codepoint": "U+2020",
+      "char": "†",
+      "glyph": "uni2020"
+    },
+    {
+      "codepoint": "U+2021",
+      "char": "‡",
+      "glyph": "uni2021"
+    },
+    {
+      "codepoint": "U+2022",
+      "char": "•",
+      "glyph": "uni2022"
+    },
+    {
+      "codepoint": "U+2026",
+      "char": "…",
+      "glyph": "uni2026"
+    },
+    {
+      "codepoint": "U+2030",
+      "char": "‰",
+      "glyph": "uni2030"
+    },
+    {
+      "codepoint": "U+2039",
+      "char": "‹",
+      "glyph": "uni2039"
+    },
+    {
+      "codepoint": "U+203A",
+      "char": "›",
+      "glyph": "uni203A"
+    },
+    {
+      "codepoint": "U+20AC",
+      "char": "€",
+      "glyph": "uni20AC"
+    },
+    {
+      "codepoint": "U+2122",
+      "char": "™",
+      "glyph": "uni2122"
+    },
+    {
+      "codepoint": "U+2212",
+      "char": "−",
+      "glyph": "uni2212"
+    }
+  ]
+}
