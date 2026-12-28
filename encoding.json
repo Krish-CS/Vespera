@@ -2,15 +2,15 @@
   "unitsPerEm": 1000,
   "ascender": 768,
   "descender": -208,
-  "glyphCount": 200,
-  "mappedCodepoints": 199,
+  "glyphCount": 229,
+  "mappedCodepoints": 228,
   "uppercase": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
   "lowercase": "abcdefghijklmnopqrstuvwxyz",
   "digits": "0123456789",
   "punctuation": "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~·–—‘’“”•…",
-  "currency": "$€",
+  "currency": "$¢£¥€₹",
   "latinExtended": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿŒœŞşŠšŸŽž",
-  "unicodeRange": "U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212",
+  "unicodeRange": "U+0020-007E, U+00A0-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2009, U+2010-2011, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202F-2030, U+2032-2033, U+2039-203A, U+20AC, U+20B9, U+2122, U+2212",
   "codepoints": [
     {
       "codepoint": "U+0020",
@@ -498,9 +498,49 @@
       "glyph": "uni00A1"
     },
     {
+      "codepoint": "U+00A2",
+      "char": "¢",
+      "glyph": "uni00A2"
+    },
+    {
+      "codepoint": "U+00A3",
+      "char": "£",
+      "glyph": "uni00A3"
+    },
+    {
+      "codepoint": "U+00A4",
+      "char": "¤",
+      "glyph": "uni00A4"
+    },
+    {
+      "codepoint": "U+00A5",
+      "char": "¥",
+      "glyph": "uni00A5"
+    },
+    {
+      "codepoint": "U+00A6",
+      "char": "¦",
+      "glyph": "uni00A6"
+    },
+    {
+      "codepoint": "U+00A7",
+      "char": "§",
+      "glyph": "uni00A7"
+    },
+    {
+      "codepoint": "U+00A8",
+      "char": "¨",
+      "glyph": "uni00A8"
+    },
+    {
       "codepoint": "U+00A9",
       "char": "©",
       "glyph": "uni00A9"
+    },
+    {
+      "codepoint": "U+00AA",
+      "char": "ª",
+      "glyph": "uni00AA"
     },
     {
       "codepoint": "U+00AB",
@@ -508,9 +548,24 @@
       "glyph": "uni00AB"
     },
     {
+      "codepoint": "U+00AC",
+      "char": "¬",
+      "glyph": "uni00AC"
+    },
+    {
+      "codepoint": "U+00AD",
+      "char": "­",
+      "glyph": "uni00AD"
+    },
+    {
       "codepoint": "U+00AE",
       "char": "®",
       "glyph": "uni00AE"
+    },
+    {
+      "codepoint": "U+00AF",
+      "char": "¯",
+      "glyph": "uni00AF"
     },
     {
       "codepoint": "U+00B0",
@@ -523,14 +578,69 @@
       "glyph": "uni00B1"
     },
     {
+      "codepoint": "U+00B2",
+      "char": "²",
+      "glyph": "uni00B2"
+    },
+    {
+      "codepoint": "U+00B3",
+      "char": "³",
+      "glyph": "uni00B3"
+    },
+    {
+      "codepoint": "U+00B4",
+      "char": "´",
+      "glyph": "uni00B4"
+    },
+    {
+      "codepoint": "U+00B5",
+      "char": "µ",
+      "glyph": "uni00B5"
+    },
+    {
+      "codepoint": "U+00B6",
+      "char": "¶",
+      "glyph": "uni00B6"
+    },
+    {
       "codepoint": "U+00B7",
       "char": "·",
       "glyph": "uni00B7"
     },
     {
+      "codepoint": "U+00B8",
+      "char": "¸",
+      "glyph": "uni00B8"
+    },
+    {
+      "codepoint": "U+00B9",
+      "char": "¹",
+      "glyph": "uni00B9"
+    },
+    {
+      "codepoint": "U+00BA",
+      "char": "º",
+      "glyph": "uni00BA"
+    },
+    {
       "codepoint": "U+00BB",
       "char": "»",
       "glyph": "uni00BB"
+    },
+    {
+      "codepoint": "U+00BC",
+      "char": "¼",
+      "glyph": "uni00BC"
+    },
+    {
+      "codepoint": "U+00BD",
+      "char": "½",
+      "glyph": "uni00BD"
+    },
+    {
+      "codepoint": "U+00BE",
+      "char": "¾",
+      "glyph": "uni00BE"
     },
     {
       "codepoint": "U+00BF",
@@ -918,6 +1028,21 @@
       "glyph": "uni02DC"
     },
     {
+      "codepoint": "U+2009",
+      "char": " ",
+      "glyph": "uni2009"
+    },
+    {
+      "codepoint": "U+2010",
+      "char": "‐",
+      "glyph": "uni2010"
+    },
+    {
+      "codepoint": "U+2011",
+      "char": "‑",
+      "glyph": "uni2011"
+    },
+    {
       "codepoint": "U+2013",
       "char": "–",
       "glyph": "uni2013"
@@ -978,9 +1103,24 @@
       "glyph": "uni2026"
     },
     {
+      "codepoint": "U+202F",
+      "char": " ",
+      "glyph": "uni202F"
+    },
+    {
       "codepoint": "U+2030",
       "char": "‰",
       "glyph": "uni2030"
+    },
+    {
+      "codepoint": "U+2032",
+      "char": "′",
+      "glyph": "uni2032"
+    },
+    {
+      "codepoint": "U+2033",
+      "char": "″",
+      "glyph": "uni2033"
     },
     {
       "codepoint": "U+2039",
@@ -996,6 +1136,11 @@
       "codepoint": "U+20AC",
       "char": "€",
       "glyph": "uni20AC"
+    },
+    {
+      "codepoint": "U+20B9",
+      "char": "₹",
+      "glyph": "uni20B9"
     },
     {
       "codepoint": "U+2122",

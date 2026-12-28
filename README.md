@@ -4,6 +4,10 @@
 
 Couture condensed display typeface featuring pinstripe inline stems, elongated diamond accents, 13° fashion italic, and 12 styles (Light–Heavy).
 
+[![Live Preview](https://img.shields.io/badge/Live%20Preview-Try%20Vespera-9A6E22?style=for-the-badge)](https://krish-cs.github.io/Krish-Type-Foundry/#vespera)
+
+> **Live Preview:** Try **Vespera** live in your browser (custom typing, weights 300–900, italics, bullets, punctuation, glyph map & embed codes) → **[https://krish-cs.github.io/Krish-Type-Foundry/#vespera](https://krish-cs.github.io/Krish-Type-Foundry/#vespera)**
+
 ![Vespera — Model & Specimen Card](preview.png)
 
 ## Quick Stats
@@ -14,7 +18,7 @@ Couture condensed display typeface featuring pinstripe inline stems, elongated d
 | **Collection** | Signature Collection · Vol. 01 |
 | **Classification** | Couture Pinstripe Inline Display |
 | **Styles** | **12** (6 weights: `300`–`900` × Upright & Italic) |
-| **Glyphs** | **200** (`199` mapped Unicode codepoints) |
+| **Glyphs** | **229** (`228` mapped Unicode codepoints) |
 | **Units Per Em (UPM)** | `1000` |
 | **Ascender / Descender** | `768` / `-208` |
 | **Formats Included** | `OTF` · `TTF` · `WOFF2` |
@@ -37,14 +41,14 @@ Couture condensed display typeface featuring pinstripe inline stems, elongated d
 | **Uppercase** | `ABCDEFGHIJKLMNOPQRSTUVWXYZ` |
 | **Lowercase** | `abcdefghijklmnopqrstuvwxyz` |
 | **Digits** | `0123456789` |
-| **Currency** | `$€` |
-| **Punctuation & Symbols** | `!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~·–—‘’“”•…` |
-| **Extended Latin** | `ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿŒœŞşŠšŸŽž` |
+| **Currency** | <code>$¢£¤¥€₹</code> |
+| **Punctuation & Symbols** | <code>!"#%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{&#124;}~¡§«¶·»¿‐‑–—‘’‚“”„†‡•…‰′″‹›</code> |
+| **Extended Latin** | <code>ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿŒœŞşŠšŸŽžƒ</code> |
 
 ### CSS `unicode-range` Encoding
 
 ```css
-unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+unicode-range: U+0020-007E, U+00A0-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2009, U+2010-2011, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202F-2030, U+2032-2033, U+2039-203A, U+20AC, U+20B9, U+2122, U+2212;
 ```
 
 > Full machine-readable codepoint map (`U+XXXX` → glyph name) is stored in [`encoding.json`](encoding.json).
